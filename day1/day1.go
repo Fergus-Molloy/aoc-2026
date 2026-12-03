@@ -1,20 +1,17 @@
 package day1
 
 import (
-	"cmp"
-	"maps"
-	"slices"
 	"strconv"
 	"strings"
 )
 
 func Pt1(inp string) (string, error) {
-	lines := strings.Split(inp, "\n")
 	counts := make(map[string]int)
-	for _, l := range lines {
+	for l := range strings.SplitSeq(inp, "\n") {
 		if l == "" {
 			continue
 		}
+
 		_, ok := counts[l]
 		if !ok {
 			counts[l] = 1
@@ -23,28 +20,31 @@ func Pt1(inp string) (string, error) {
 		}
 	}
 
-	keys := slices.Collect(maps.Keys(counts))
-	slices.SortFunc(keys, func(a string, b string) int {
-		return cmp.Compare(counts[a], counts[b])
-	})
+	sorted := make([]int, 3)
+	for k, v := range counts {
+		for i, sortedKey := range sorted {
+			sortedKeyStr := strconv.Itoa(sortedKey)
+			if v > counts[sortedKeyStr] {
+				copy(sorted[i+1:], sorted[i:])
+				keyInt, _ := strconv.Atoi(k)
+				sorted[i] = keyInt
+				break
+			}
+		}
+	}
 
 	v := 1
-	for _, k := range keys[len(keys)-3:] {
-		intKey, err := strconv.Atoi(k)
-		if err != nil {
-			return "", err
-		}
-
-		v *= intKey
+	for _, k := range sorted {
+		v *= k
 	}
 
 	return strconv.Itoa(v), nil
 }
 
 func Pt2(inp string) (string, error) {
-	lines := strings.Split(inp, "\n")
 	counts := make(map[string]int)
-	for _, l := range lines {
+	counts["0"] = 5000 // ID 0 doesn't exist, lookups for 0 return an impossibly high number
+	for l := range strings.SplitSeq(inp, "\n") {
 		if l == "" {
 			continue
 		}
@@ -56,19 +56,22 @@ func Pt2(inp string) (string, error) {
 		}
 	}
 
-	keys := slices.Collect(maps.Keys(counts))
-	slices.SortFunc(keys, func(a string, b string) int {
-		return cmp.Compare(counts[a], counts[b])
-	})
+	sorted := make([]int, 3)
+	for k, v := range counts {
+		for i, sortedKey := range sorted {
+			sortedKeyStr := strconv.Itoa(sortedKey)
+			if v < counts[sortedKeyStr] {
+				copy(sorted[i+1:], sorted[i:])
+				keyInt, _ := strconv.Atoi(k)
+				sorted[i] = keyInt
+				break
+			}
+		}
+	}
 
 	v := 1
-	for _, k := range keys[:3] {
-		intKey, err := strconv.Atoi(k)
-		if err != nil {
-			return "", err
-		}
-
-		v *= intKey
+	for _, k := range sorted {
+		v *= k
 	}
 
 	return strconv.Itoa(v), nil

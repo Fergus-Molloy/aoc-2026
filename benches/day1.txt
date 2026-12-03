@@ -1,0 +1,27 @@
+?   	github.com/fergus-molloy/aoc2026	[no test files]
+goos: linux
+goarch: amd64
+pkg: github.com/fergus-molloy/aoc2026/day1
+cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
+BenchmarkPt1-24    	    6820	    163680 ns/op	   58928 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    5696	    217054 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    6388	    179342 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    6600	    181464 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    9766	    169275 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    7537	    173849 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    8425	    162492 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    6802	    163220 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    6452	    169574 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt1-24    	    8352	    145185 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkPt2-24    	    7867	    145626 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    9433	    146321 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    8030	    144104 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	   10000	    161303 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    6082	    183884 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    6799	    164647 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    6913	    181093 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    6247	    174262 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    8152	    184451 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkPt2-24    	    6615	    181242 ns/op	   58936 B/op	    1507 allocs/op
+PASS
+ok  	github.com/fergus-molloy/aoc2026/day1	25.047s
