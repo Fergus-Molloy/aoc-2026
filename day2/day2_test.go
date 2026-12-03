@@ -11,24 +11,29 @@ func TestExamples(t *testing.T) {
 		wantPT1, wantPT2 string
 	}{
 		{
+			inp:     `obbvb`,
 			wantPT1: "16",
 			wantPT2: "",
-			inp:     `obbvb`,
 		},
 		{
+			inp:     `roygbv`,
 			wantPT1: "11",
 			wantPT2: "",
-			inp:     `roygbv`,
 		},
 		{
+			inp:     `vbgyor`,
 			wantPT1: "30",
 			wantPT2: "",
-			inp:     `vbgyor`,
 		},
 		{
+			inp:     `vvvvvv`,
 			wantPT1: "35",
 			wantPT2: "",
-			inp:     `vvvvvv`,
+		},
+		{
+			inp:     `rybryb`,
+			wantPT1: "",
+			wantPT2: "32",
 		},
 	}
 
@@ -38,7 +43,7 @@ func TestExamples(t *testing.T) {
 			t.Fatalf("unexpected error pt1: %v", err)
 		}
 
-		if got1 != tc.wantPT1 {
+		if tc.wantPT1 != "" && got1 != tc.wantPT1 {
 			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.wantPT1, got1)
 		}
 
@@ -47,7 +52,7 @@ func TestExamples(t *testing.T) {
 			t.Fatalf("unexpected error pt2: %v", err)
 		}
 
-		if got2 != tc.wantPT2 {
+		if tc.wantPT2 != "" && got2 != tc.wantPT2 {
 			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.wantPT2, got2)
 		}
 	}
@@ -68,13 +73,12 @@ func TestPt1(t *testing.T) {
 }
 
 func TestPt2(t *testing.T) {
-	t.Skip()
-	d, err := os.ReadFile("../inputs/1")
+	d, err := os.ReadFile("../inputs/2")
 	if err != nil {
 		t.Fatalf("failed to read input file: %v", err)
 	}
 
-	want := "220355787"
+	want := "5995"
 
 	got, err := Pt2(string(d))
 	if got != want {

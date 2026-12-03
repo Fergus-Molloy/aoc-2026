@@ -37,15 +37,21 @@ goos: linux
 goarch: amd64
 pkg: github.com/fergus-molloy/aoc2026/day2
 cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
-       │ benches/day2.txt │
-       │      sec/op      │
-Pt1-24        1.626µ ± 1%
+        │ benches/day2.txt │
+        │      sec/op      │
+Pt1-24         1.732µ ± 1%
+Pt2-24         1.410µ ± 0%
+geomean        1.563µ
 
-       │ benches/day2.txt │
-       │       B/op       │
-Pt1-24         4.000 ± 0%
+        │ benches/day2.txt │
+        │       B/op       │
+Pt1-24          4.000 ± 0%
+Pt2-24          4.000 ± 0%
+geomean         4.000
 
-       │ benches/day2.txt │
-       │    allocs/op     │
-Pt1-24         1.000 ± 0%
+        │ benches/day2.txt │
+        │    allocs/op     │
+Pt1-24          1.000 ± 0%
+Pt2-24          1.000 ± 0%
+geomean         1.000
 ```

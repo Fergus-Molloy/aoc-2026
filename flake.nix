@@ -36,6 +36,7 @@
               self.formatter.${system}
               go
               gopls
+              gotools
               golangci-lint
               goperf
             ];

@@ -25,14 +25,13 @@ func BenchmarkPt1(b *testing.B) {
 }
 
 func BenchmarkPt2(b *testing.B) {
-	b.Skip()
 	d, err := os.ReadFile("../inputs/2")
 	if err != nil {
 		b.Fatalf("failed to read input file: %v", err)
 	}
 	inp := string(d)
 
-	want := ""
+	want := "5995"
 
 	got, err := Pt2(inp)
 	if got != want {

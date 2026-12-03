@@ -4,8 +4,6 @@ import (
 	"strconv"
 )
 
-const waypoints = "roygbv"
-
 func Pt1(inp string) (string, error) {
 	var next, distance int
 	current := 1
@@ -41,6 +39,45 @@ func Pt1(inp string) (string, error) {
 }
 
 func Pt2(inp string) (string, error) {
+	counts := make([]int, 6)
+	for _, c := range inp {
+		switch c {
+		case 'r':
+			counts[0] += 1
+		case 'v':
+			counts[1] += 1
+		case 'b':
+			counts[2] += 1
+		case 'g':
+			counts[3] += 1
+		case 'y':
+			counts[4] += 1
+		case 'o':
+			counts[5] += 1
+		default:
+			continue
+		}
+	}
 
-	return "", nil
+	distance := 0
+	last := 0
+	first := true
+	for k, v := range counts {
+		if v <= 0 {
+			continue
+		}
+
+		var travelled int
+		if first {
+			travelled = 6 * v
+			first = false
+		} else {
+			travelled = (6 * (v - 1)) + ((6 - k) + last)
+		}
+
+		distance += travelled
+		last = k
+	}
+
+	return strconv.Itoa(distance), nil
 }

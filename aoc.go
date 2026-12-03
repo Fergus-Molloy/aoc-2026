@@ -5,10 +5,12 @@ import (
 	"os"
 
 	"github.com/fergus-molloy/aoc2026/day1"
+	"github.com/fergus-molloy/aoc2026/day2"
 )
 
 func main() {
 	run(1, day1.Pt1, day1.Pt2)
+	run(2, day2.Pt1, day2.Pt2)
 }
 
 func run(day int, pt1 func(string) (string, error), pt2 func(string) (string, error)) {
