@@ -5,7 +5,7 @@ import (
 	"testing"
 )
 
-func BenchmarkPt1(b *testing.B) {
+func BenchmarkDay1Pt1(b *testing.B) {
 	d, err := os.ReadFile("../inputs/1")
 	if err != nil {
 		b.Fatalf("failed to read input file: %v", err)
@@ -24,7 +24,7 @@ func BenchmarkPt1(b *testing.B) {
 	}
 }
 
-func BenchmarkPt2(b *testing.B) {
+func BenchmarkDay1Pt2(b *testing.B) {
 	d, err := os.ReadFile("../inputs/1")
 	if err != nil {
 		b.Fatalf("failed to read input file: %v", err)

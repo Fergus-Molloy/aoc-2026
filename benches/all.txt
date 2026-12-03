@@ -1,0 +1,53 @@
+?   	github.com/fergus-molloy/aoc2026	[no test files]
+goos: linux
+goarch: amd64
+pkg: github.com/fergus-molloy/aoc2026/day1
+cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
+BenchmarkDay1Pt1-24    	    8608	    184753 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    6529	    174942 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	   10000	    157831 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    7164	    148378 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	   10000	    141175 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	   10000	    155537 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    8760	    143268 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    6798	    171745 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    6778	    155150 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt1-24    	    8559	    138211 ns/op	   58927 B/op	    1504 allocs/op
+BenchmarkDay1Pt2-24    	   10000	    168255 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    9192	    140908 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    8292	    133579 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	   10000	    168462 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    8131	    136394 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    7159	    165535 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	   10000	    130592 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	   10000	    156607 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    8196	    147671 ns/op	   58935 B/op	    1507 allocs/op
+BenchmarkDay1Pt2-24    	    6570	    168007 ns/op	   58935 B/op	    1507 allocs/op
+PASS
+ok  	github.com/fergus-molloy/aoc2026/day1	26.264s
+goos: linux
+goarch: amd64
+pkg: github.com/fergus-molloy/aoc2026/day2
+cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
+BenchmarkDay2Pt1-24    	  732304	      1635 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  725065	      1631 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  717402	      1627 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  733851	      1636 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  722613	      1626 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  725330	      1639 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  719646	      1628 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  704163	      1622 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  716538	      1615 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt1-24    	  722685	      1666 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  832898	      1323 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  881088	      1330 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  844327	      1330 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  881379	      1334 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  836199	      1344 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  897062	      1338 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  874146	      1330 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  897002	      1337 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  875540	      1337 ns/op	       4 B/op	       1 allocs/op
+BenchmarkDay2Pt2-24    	  830594	      1337 ns/op	       4 B/op	       1 allocs/op
+PASS
+ok  	github.com/fergus-molloy/aoc2026/day2	23.341s
