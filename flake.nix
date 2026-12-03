@@ -37,6 +37,7 @@
               go
               gopls
               golangci-lint
+              goperf
             ];
           };
         }
