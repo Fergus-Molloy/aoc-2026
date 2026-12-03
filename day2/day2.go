@@ -7,35 +7,34 @@ import (
 const waypoints = "roygbv"
 
 func Pt1(inp string) (string, error) {
-	program := make([]int, 0, len(inp))
+	var next, distance int
+	current := 1
 	for _, c := range inp {
 		switch c {
 		case 'r':
-			program = append(program, 1)
+			next = 1
 		case 'o':
-			program = append(program, 2)
+			next = 2
 		case 'y':
-			program = append(program, 3)
+			next = 3
 		case 'g':
-			program = append(program, 4)
+			next = 4
 		case 'b':
-			program = append(program, 5)
+			next = 5
 		case 'v':
-			program = append(program, 6)
+			next = 6
+		default:
+			continue
 		}
-	}
 
-	distance := 0
-	current := 1
-	for _, i := range program {
-		if i <= current {
-			travelled := (6 - current) + i
+		if next <= current {
+			travelled := (6 - current) + next
 			distance += travelled
 		} else {
-			travelled := i - current
+			travelled := next - current
 			distance += travelled
 		}
-		current = i
+		current = next
 	}
 
 	return strconv.Itoa(distance), nil
