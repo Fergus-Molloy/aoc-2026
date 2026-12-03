@@ -1,19 +1,18 @@
 package day1
 
 import (
-	"errors"
 	"os"
 	"testing"
 )
 
-func TestExamplesPT1(t *testing.T) {
+func TestExamples(t *testing.T) {
 	tests := []struct {
-		inp string
-		out string
-		err error
+		inp              string
+		wantPT1, wantPT2 string
 	}{
 		{
-			out: "186276",
+			wantPT1: "186276",
+			wantPT2: "193050",
 			inp: `57
 57
 55
@@ -39,59 +38,22 @@ func TestExamplesPT1(t *testing.T) {
 	}
 
 	for _, tc := range tests {
-		res, err := Pt1(tc.inp)
-
-		if tc.err != nil && !errors.Is(err, tc.err) {
-			t.Fatalf("expected error\nwant: %v\n got: %v", tc.err, err)
+		got1, err := Pt1(tc.inp)
+		if err != nil {
+			t.Fatalf("unexpected error pt1: %v", err)
 		}
 
-		if res != tc.out {
-			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.out, res)
-		}
-	}
-}
-
-func TestExamplesPT2(t *testing.T) {
-	tests := []struct {
-		inp string
-		out string
-		err error
-	}{
-		{
-			out: "193050",
-			inp: `57
-57
-55
-57
-76
-78
-57
-45
-43
-78
-43
-76
-43
-78
-57
-45
-57
-76
-43
-43
-76`,
-		},
-	}
-
-	for _, tc := range tests {
-		res, err := Pt2(tc.inp)
-
-		if tc.err != nil && !errors.Is(err, tc.err) {
-			t.Fatalf("expected error\nwant: %v\n got: %v", tc.err, err)
+		if got1 != tc.wantPT1 {
+			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.wantPT1, got1)
 		}
 
-		if res != tc.out {
-			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.out, res)
+		got2, err := Pt2(tc.inp)
+		if err != nil {
+			t.Fatalf("unexpected error pt2: %v", err)
+		}
+
+		if got2 != tc.wantPT2 {
+			t.Fatalf("unexpected output\nwant: %s\n got: %s", tc.wantPT2, got2)
 		}
 	}
 }
