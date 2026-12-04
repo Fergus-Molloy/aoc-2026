@@ -55,3 +55,23 @@ Pt1-24          1.000 ± 0%
 Pt2-24          1.000 ± 0%
 geomean         1.000
 ```
+
+### Day 3
+
+```
+goos: linux
+goarch: amd64
+pkg: github.com/fergus-molloy/aoc2026/day3
+cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
+           │ benches/day3.txt │
+           │      sec/op      │
+Day3Pt1-24        123.7µ ± 1%
+
+           │ benches/day3.txt │
+           │       B/op       │
+Day3Pt1-24       2.253Ki ± 0%
+
+           │ benches/day3.txt │
+           │    allocs/op     │
+Day3Pt1-24         2.000 ± 0%
+```

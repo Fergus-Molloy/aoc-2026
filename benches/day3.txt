@@ -1,0 +1,16 @@
+goos: linux
+goarch: amd64
+pkg: github.com/fergus-molloy/aoc2026/day3
+cpu: 12th Gen Intel(R) Core(TM) i9-12900KF
+BenchmarkDay3Pt1-24    	    9517	    124715 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9364	    123972 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9525	    124180 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9351	    123444 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9412	    123448 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9368	    123421 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9524	    125599 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9368	    124296 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9601	    123120 ns/op	    2307 B/op	       2 allocs/op
+BenchmarkDay3Pt1-24    	    9507	    123295 ns/op	    2307 B/op	       2 allocs/op
+PASS
+ok  	github.com/fergus-molloy/aoc2026/day3	11.728s
